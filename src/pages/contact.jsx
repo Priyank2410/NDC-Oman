@@ -1,6 +1,8 @@
 import React, { useState } from 'react'
 import './contact.css'
 
+const API_URL = import.meta.env.VITE_API_URL;
+
 const Contact = () => {
     // 1. State for each form field
     const [name, setName] = useState("");
@@ -31,7 +33,7 @@ const Contact = () => {
 
         try {
             // 5. Send POST request to server
-            const response = await fetch("http://localhost:2000/send-email", {
+            const response = await fetch(`${API_URL}/send-email`, {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify(newContact)
