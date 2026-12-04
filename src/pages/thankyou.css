@@ -1,0 +1,329 @@
+.page-thankyou {
+
+& {
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    cursor: default;
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+    color: #1a1a1a;
+}
+
+/* HEADER / NAVBAR */
+#header {
+    background-color: #ffffff;
+    width: 100%;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    position: relative;
+    z-index: 100;
+}
+
+.header-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 24px 60px 16px 60px;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.header-left {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.logo {
+    height: 48px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+
+.breadcrumb {
+    font-size: 13px;
+    color: #7b8699;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.breadcrumb a {
+    color: #7b8699;
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.2s ease;
+}
+
+.breadcrumb a:hover {
+    color: #1e3a8a;
+}
+
+.breadcrumb span {
+    font-size: 12px;
+}
+
+.breadcrumb .current {
+    color: #2b3b55;
+    font-weight: 500;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    padding-top: 6px;
+}
+
+.nevbar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+.nevbar a {
+    color: #222222;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.nevbar a:hover {
+    color: rgb(40, 56, 145);
+}
+
+.nevbar a.active {
+    color: rgb(40, 56, 145);
+}
+
+.arrow {
+    font-size: 11px;
+    opacity: 0.7;
+}
+
+.btn-contact {
+    background-color: rgb(40, 56, 145);
+    color: #ffffff !important;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    transition: background-color 0.2s ease;
+    white-space: nowrap;
+}
+
+.btn-contact:hover {
+    background-color: rgb(28, 42, 115);
+}
+
+/* MAIN CONTENT CONTAINER */
+#content {
+    width: 100%;
+    min-height: calc(100vh - 120px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px 80px 20px;
+    box-sizing: border-box;
+    background-color: #ffffff;
+}
+
+/* BOX 1: THANK YOU CARD */
+.box1 {
+    width: 100%;
+    max-width: 590px;
+    background-color: rgb(40, 56, 145);
+    border-radius: 20px;
+    padding: 50px 48px 46px 48px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-sizing: border-box;
+    box-shadow: 0 20px 50px rgba(40, 56, 145, 0.28);
+    position: relative;
+}
+
+/* Bubble with Thumbs-Up Icon */
+.thank-bubble-wrapper {
+    position: relative;
+    width: 96px;
+    height: 96px;
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bubble-circle {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bubble-bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.22));
+}
+
+.thumb-icon {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+}
+
+.svg-thumb {
+    width: 38px;
+    height: 38px;
+    fill: #ffffff;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+/* Typography */
+.thank-heading {
+    color: #ffffff;
+    font-size: 34px;
+    font-weight: 700;
+    margin: 0 0 16px 0;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+}
+
+.thank-subtitle {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 500;
+    margin: 0 0 14px 0;
+    line-height: 1.5;
+}
+
+.thank-subtitle .product-name {
+    display: inline-block;
+    margin-top: 2px;
+}
+
+.thank-description {
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 12.5px;
+    line-height: 1.6;
+    max-width: 440px;
+    margin: 0 0 32px 0;
+    font-weight: 400;
+}
+
+/* OK Button */
+.btn-ok {
+    position: relative;
+    background-color: #ffffff;
+    color: rgb(40, 56, 145);
+    font-size: 14px;
+    font-weight: 700;
+    font-family: inherit;
+    padding: 10px 38px;
+    border-radius: 5px;
+    border: none;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    overflow: hidden;
+    transition: transform 0.15s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
+}
+
+.btn-ok:hover {
+    background-color: #f8fafc;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.24);
+}
+
+.btn-ok .corner-triangle {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 0 10px 10px 0;
+    border-color: transparent rgb(40, 56, 145) transparent transparent;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .header-container {
+        padding: 20px 24px 16px 24px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .nevbar {
+        gap: 16px;
+    }
+}
+
+@media (max-width: 600px) {
+    #content {
+        padding: 40px 16px 60px 16px;
+    }
+
+    .box1 {
+        padding: 42px 22px 36px 22px;
+        border-radius: 16px;
+    }
+
+    .thank-heading {
+        font-size: 28px;
+    }
+
+    .thank-subtitle {
+        font-size: 14.5px;
+    }
+
+    .thank-description {
+        font-size: 12px;
+        margin-bottom: 26px;
+    }
+
+    .thank-bubble-wrapper {
+        width: 82px;
+        height: 82px;
+        margin-bottom: 20px;
+    }
+
+    .svg-thumb {
+        width: 32px;
+        height: 32px;
+    }
+
+    .btn-ok {
+        padding: 9px 32px;
+        font-size: 13px;
+    }
+}
+}

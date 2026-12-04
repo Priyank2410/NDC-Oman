@@ -1,0 +1,10 @@
+@import './bahar.css';
+
+/* Scoped styling for New No.1 Action */
+.page-no1 {
+    background-color: #ffffff;
+}
+
+.page-no1 .baharimg1 {
+    object-position: center;
+}

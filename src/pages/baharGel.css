@@ -1,0 +1,10 @@
+@import './bahar.css';
+
+/* Scoped styling for Bahar Advanced Matic Gel */
+.page-baharGel {
+    background-color: #ffffff;
+}
+
+.page-baharGel .baharimg1 {
+    object-position: center;
+}

@@ -1,0 +1,10 @@
+@import './bahar.css';
+
+/* Scoped styling for Bahar Fabric Softener */
+.page-softener {
+    background-color: #ffffff;
+}
+
+.page-softener .baharimg1 {
+    object-position: center;
+}

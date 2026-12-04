@@ -1,0 +1,10 @@
+@import './bahar.css';
+
+/* Scoped styling for Bahar Bleach */
+.page-bleach {
+    background-color: #ffffff;
+}
+
+.page-bleach .baharimg1 {
+    object-position: center;
+}

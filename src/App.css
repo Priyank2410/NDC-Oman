@@ -1,0 +1,284 @@
+/* Global Navigation Dropdown Styles for Media */
+.media-dropdown-wrapper {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
+
+.media-dropdown-wrapper>a {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    color: #222222;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.media-dropdown-wrapper>a:hover,
+.media-dropdown-wrapper>a.active {
+    color: rgb(40, 56, 145);
+}
+
+.media-dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #ffffff;
+    min-width: 170px;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    padding: 8px 0;
+    margin-top: 8px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(6px);
+    transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Invisible bridge so hover is seamless when moving down */
+.media-dropdown-menu::before {
+    content: '';
+    position: absolute;
+    top: -12px;
+    left: 0;
+    right: 0;
+    height: 12px;
+}
+
+.media-dropdown-wrapper:hover .media-dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.media-dropdown-item {
+    padding: 10px 18px;
+    font-size: 13.5px;
+    font-weight: 500;
+    color: #333333 !important;
+    text-decoration: none !important;
+    display: block !important;
+    transition: background-color 0.15s ease, color 0.15s ease;
+    white-space: nowrap;
+}
+
+.media-dropdown-item:hover {
+    background-color: #f1f5f9;
+    color: rgb(40, 56, 145) !important;
+}
+
+/* Add to Cart Button for Product Pages */
+.hero-btn-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.btn-add-to-cart {
+    position: relative;
+    background-color: transparent;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    font-size: 14.5px;
+    font-weight: 600;
+    font-family: inherit;
+    padding: 11px 28px;
+    border-radius: 6px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: all 0.2s ease;
+    backdrop-filter: blur(4px);
+    background-color: rgba(0, 0, 0, 0.25);
+    white-space: nowrap;
+}
+
+.btn-add-to-cart:hover {
+    background-color: #ffffff;
+    color: rgb(40, 56, 145);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+
+.btn-add-to-cart:active {
+    transform: translateY(0);
+}
+
+.btn-add-to-cart-box2 {
+    margin-top: 24px;
+    position: relative;
+    background-color: rgb(40, 56, 145);
+    color: #ffffff;
+    font-size: 14.5px;
+    font-weight: 600;
+    font-family: inherit;
+    padding: 12px 32px;
+    border: none;
+    outline: none;
+    border-radius: 6px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+    box-shadow: 0 4px 14px rgba(40, 56, 145, 0.35);
+    white-space: nowrap;
+}
+
+.btn-add-to-cart-box2:hover {
+    background-color: rgb(28, 42, 115);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(40, 56, 145, 0.45);
+}
+
+.btn-add-to-cart-box2:active {
+    transform: translateY(0);
+}
+
+/* Cart Option in Header Navbar (Transparent, No Background) */
+.cart-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 6px;
+    margin-left: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+    vertical-align: middle;
+}
+
+.cart-link:hover {
+    background: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+    transform: scale(1.12);
+    opacity: 0.85;
+}
+
+.cart-link:active {
+    transform: scale(0.95);
+}
+
+.cart-link.active {
+    background: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+.cart-icon {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.2s ease;
+}
+
+/* Cart Counter Badge */
+.cart-count-badge {
+    position: absolute;
+    top: -2px;
+    right: -4px;
+    background: linear-gradient(135deg, #e53935 0%, #c62828 100%);
+    color: #ffffff;
+    font-size: 10.5px;
+    font-weight: 700;
+    font-family: inherit;
+    min-width: 18px;
+    height: 18px;
+    line-height: 18px;
+    text-align: center;
+    border-radius: 9px;
+    padding: 0 4px;
+    border: 2px solid #ffffff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+    pointer-events: none;
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@keyframes badgePop {
+    0% {
+        transform: scale(0);
+    }
+    70% {
+        transform: scale(1.25);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Global Add to Cart Toast */
+.global-cart-toast {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    background-color: rgb(40, 56, 145);
+    color: #ffffff;
+    padding: 14px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    animation: toastSlideUp 0.25s ease-out;
+}
+
+.global-cart-toast .toast-check {
+    color: #4ade80;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.global-cart-toast .toast-text {
+    color: #ffffff;
+}
+
+.global-cart-toast .toast-link {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 4px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 12.5px;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+    white-space: nowrap;
+}
+
+.global-cart-toast .toast-link:hover {
+    background-color: #ffffff;
+    color: rgb(40, 56, 145);
+}
+
+@keyframes toastSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+

@@ -1,0 +1,10 @@
+@import './bahar.css';
+
+/* Scoped styling for Gentil Fabric Softener */
+.page-gentil {
+    background-color: #ffffff;
+}
+
+.page-gentil .baharimg1 {
+    object-position: center;
+}

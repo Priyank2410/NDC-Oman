@@ -1,0 +1,10 @@
+@import './bahar.css';
+
+/* Scoped styling for New Site Detergent Powder */
+.page-site {
+    background-color: #ffffff;
+}
+
+.page-site .baharimg1 {
+    object-position: center;
+}

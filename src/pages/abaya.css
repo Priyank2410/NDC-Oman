@@ -1,0 +1,10 @@
+@import './bahar.css';
+
+/* Scoped styling for Bahar Abaya */
+.page-abaya {
+    background-color: #ffffff;
+}
+
+.page-abaya .baharimg1 {
+    object-position: center;
+}
