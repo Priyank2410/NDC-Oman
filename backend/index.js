@@ -78,6 +78,8 @@ transporter.verify((error, success) => {
 //     });
 // });
 
-app.listen(2000, () => {
-  console.log("Server staart on http://localhost:2000");
+const PORT = process.env.PORT || 2000;
+
+app.listen(PORT, "0.0.0.0", () => {
+    console.log(`Server running on port ${PORT}`);
 });
